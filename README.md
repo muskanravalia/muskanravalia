@@ -43,4 +43,4 @@ Currently exploring Generative AI, Large Language Models (LLMs), Deep Learning, 
 
 - **AI Story Generator** – A Generative AI-based application that creates creative short stories using AI.
 - **AI Social Media Caption Generator** – An AI-powered application that generates engaging social media captions and post content.
-- **SoulCare AI** – An
+
