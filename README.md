@@ -1,4 +1,4 @@
-# Hey there! 👋 I'm Muskan Ravalia
+# Hey there! 👋 I'm Muskan 
 
 ### 💻 Computer Science Engineering Student | AI/ML Enthusiast | Aspiring Software Developer
 
